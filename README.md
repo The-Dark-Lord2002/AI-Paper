@@ -5,27 +5,24 @@
 پایان‌نامه‌ی کارشناسی ارشد، دانشگاه صنعتی شاهرود.
 دانشجو: محمد مهدی عرب · استاد راهنما: دکتر هدی مشایخی · استاد مشاور: دکتر مریم خدابخش
 
-## ساختار مخزن
+## دسترسی سریع
 
-```
-AI-Paper/
-├── maib-thesis/                     کد پایان‌نامه (هر گام پروپوزال یک فایل)
-│   ├── config.py, step1 … step6, models.py, losses.py, common.py
-│   ├── MAIB_Pipeline.ipynb          اجرای همه‌ی گام‌ها در یک نوت‌بوک
-│   ├── results/                     نتیجه‌ی هر اجرا (JSON)
-│   └── reports/                     جدول‌ها و نمودارها
-├── maib-bert-pretraining/           پروژه‌ی مستقل: پیش‌آموزش BERT روی متون دریایی (MLM) و سپس fine-tuning
-├── docs/
-│   ├── proposal/                    پروپوزال (PDF و Word)
-│   └── papers/                      مقاله‌های مرتبط؛ مقاله‌ی مرجع با برچسب REFERENCE
-└── presentations/
-    ├── 1405-7-19_progress-meeting/  گزارش Word، اسلایدها و راهنمای آمادگی جلسه
-    ├── 1405-7-21_results/            نتایج کامل برای استاد راهنما (PDF)
-    ├── 1405-7-21_full-report/        مرور کامل کار برای خود دانشجو
-    └── _build/                      اسکریپت‌هایی که این فایل‌ها را از نتایج می‌سازند
-```
+| برای چه کاری؟ | فایل‌ها |
+|---|---|
+| جلسه با استاد راهنما | [گزارش استاد](presentations/Thesis-Meeting/01-supervisor-report.pdf) · [پاورپوینت ارائه](presentations/Thesis-Meeting/03-thesis-presentation-fa.pptx) · [راهنمای شخصی دانشجو](presentations/Thesis-Meeting/02-personal-study-guide.pdf) |
+| آزمایش پایانی پیش‌آموزش و دسته‌بندی | [مقایسهٔ نهایی سه بذر](AI-Paper-main/maib-bert-pretraining-server/reports/comparison.md) · [کد دسته‌بندی ۹‌کلاسه](AI-Paper-main/maib-bert-pretraining-server/step4_finetune.py) · [پیش‌بینی‌های آزمون](AI-Paper-main/maib-bert-pretraining-server/results) |
+| مطالعهٔ اول دربارهٔ معماری و عدم توازن رده‌ها | [کد و دستور اجرا](maib-thesis/README.md) · [جدول نتایج](maib-thesis/reports/main_table.md) |
+| مقالهٔ اول | [متن مقاله (PDF)](docs/Imbalanced%20Maritime%20Incident%20Classification%20Using%20BERT%E2%80%93BiLSTM%20with%20Attention%20and%20LLM-Based%20Data%20Augmentation/main.pdf) · [نسخهٔ Word](docs/Imbalanced%20Maritime%20Incident%20Classification%20Using%20BERT%E2%80%93BiLSTM%20with%20Attention%20and%20LLM-Based%20Data%20Augmentation/main.docx) · [منبع LaTeX](docs/Imbalanced%20Maritime%20Incident%20Classification%20Using%20BERT%E2%80%93BiLSTM%20with%20Attention%20and%20LLM-Based%20Data%20Augmentation/main.tex) |
+| طرح پایان‌نامه | [پروپوزال](docs/proposal/Proposal.pdf) · [مدارک ثبت ایرانداک](docs/proposal/registration) |
+| منابع و ارائه‌های پیشین | [مقالات مرجع](docs/papers) · [راهنمای فارسی مقاله](docs/paper_guide_fa.pdf) · [ارائه‌ها](presentations) · [قالب کنفرانس IEEE](docs/templates/IEEE-conference-template-062824) |
 
-## نتایج فعلی
+## نسخه‌های پیش‌آموزش
+
+- [نسخهٔ لپ‌تاپ](maib-bert-pretraining) شامل کد پیش‌آموزش و [نتایج اجرای مقدماتی](maib-bert-pretraining/archive/light/reports/comparison.md) است.
+- [نسخهٔ سرور](maib-bert-pretraining-server) راهنمای اجرا و نوت‌بوک‌های سرور را دارد. [بستهٔ آمادهٔ انتقال](maib-server.zip) شامل داده‌ها و فایل‌های لازم برای اجراست.
+- [پوشهٔ اجرای نهایی](AI-Paper-main/maib-bert-pretraining-server) شامل گزارش‌های پیش‌آموزش و نتایج ریزتنظیم است. در این آزمایش، BERT ساده با پیش‌آموزش روی متن‌های بخش آموزش به میانگین Macro-F1 برابر ۰٫۹۱۶ و دقت ۹۳٫۹٪ رسید.
+
+## نتایج مطالعهٔ اول
 
 دادگان عمومی MAIB، ۹ کلاس، ۸۶۵ گزارش آزمون. میانگین ± انحراف معیار روی ۲ seed.
 
