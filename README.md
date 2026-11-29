@@ -19,7 +19,7 @@
 ## نسخه‌های پیش‌آموزش
 
 - [نسخهٔ لپ‌تاپ](maib-bert-pretraining) شامل کد پیش‌آموزش و [نتایج اجرای مقدماتی](maib-bert-pretraining/archive/light/reports/comparison.md) است.
-- [نسخهٔ سرور](maib-bert-pretraining-server) راهنمای اجرا و نوت‌بوک‌های سرور را دارد. [بستهٔ آمادهٔ انتقال](maib-server.zip) شامل داده‌ها و فایل‌های لازم برای اجراست.
+- [راهنمای نسخهٔ سرور](AI-Paper-main/maib-bert-pretraining-server/README.md) دستورهای اجرا و توضیح نوت‌بوک‌های سرور را دارد.
 - [پوشهٔ اجرای نهایی](AI-Paper-main/maib-bert-pretraining-server) شامل گزارش‌های پیش‌آموزش و نتایج ریزتنظیم است. در این آزمایش، BERT ساده با پیش‌آموزش روی متن‌های بخش آموزش به میانگین Macro-F1 برابر ۰٫۹۱۶ و دقت ۹۳٫۹٪ رسید.
 
 ## نتایج مطالعهٔ اول
