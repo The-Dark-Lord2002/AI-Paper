@@ -1,0 +1,10 @@
+class,train,validation,test,total
+Accident to person(s),1163,249,250,1662
+Capsizing / Listing,69,15,15,99
+Collision,228,49,49,326
+Contact,284,61,61,406
+Damage / Loss Of Equipment,962,206,206,1374
+Fire / Explosion,227,49,48,324
+Flooding / Foundering,131,28,28,187
+Grounding / Stranding,393,84,84,561
+Loss Of Control,576,123,124,823
