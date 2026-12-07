@@ -8,7 +8,7 @@ The experiment used **two data sources, three encoder initializations and one su
 
 ![Historical architecture and evaluation](02_model_and_evaluation.png)
 
-[Download both maps as a PDF](dapt_tapt_experiment_maps.pdf) · [Per-seed results](per_seed_results.csv) · [Class-by-split counts](class_split_counts.csv) · [Recorded data and MLM provenance](provenance.json)
+[Download the complete PDF report](dapt_tapt_complete_experiment_report.pdf) · [Download only the two maps](dapt_tapt_experiment_maps.pdf) · [Per-seed results](per_seed_results.csv) · [Class-by-split counts](class_split_counts.csv) · [Recorded data and MLM provenance](provenance.json)
 
 ## 1. Dataset A: labeled MAIB incident type reports
 
